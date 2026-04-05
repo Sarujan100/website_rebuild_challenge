@@ -31,7 +31,7 @@ export function Navbar() {
           href="/contact"
           className="rounded-md border border-slate-300 px-3 py-2 text-xs font-medium uppercase tracking-wide text-slate-800 transition hover:bg-slate-100"
         >
-          Project Inquiry
+          Contact
         </Link>
       </div>
     </header>

@@ -115,3 +115,41 @@ node --check src/routes/leads.js
 - Backend uses server-side Supabase access with service role key.
 - Backend and frontend run in strict data mode (no fallback sample data).
 - Lead submission requires backend Supabase env configuration.
+
+## 5) Send Message To All Lead Emails
+
+You can fetch all records from the `leads` table and send a message to each email address from backend.
+
+1. Add SMTP settings in `backend/.env`:
+
+```env
+SMTP_HOST=smtp.your-provider.com
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=your_smtp_user
+SMTP_PASS=your_smtp_password
+SMTP_FROM=EMC4U <noreply@your-domain.com>
+BULK_EMAIL_SUBJECT=EMC4U Follow-up
+BULK_EMAIL_MESSAGE=Hello {name},\n\nThank you for contacting EMC4U. We received your inquiry and will respond shortly.\n\nRegards,\nEMC4U Team
+```
+
+2. Install backend deps (includes `nodemailer`):
+
+```bash
+cd backend
+npm install
+```
+
+3. Preview recipients without sending:
+
+```bash
+npm run send:lead-emails -- --dry-run
+```
+
+4. Send emails to all leads:
+
+```bash
+npm run send:lead-emails
+```
+
+Template placeholders supported in subject/body: `{name}`, `{email}`, `{inquiryType}`.

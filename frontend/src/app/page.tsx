@@ -16,12 +16,12 @@ export default async function Home() {
               Electromagnetic Compatibility Consulting
             </p>
             <h1 className="mt-4 text-4xl font-semibold tracking-tight md:text-5xl">
-              EMC expertise and software methods for mission-critical engineering programs.
+              EMC expertise and software support for mission-critical engineering programs.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-200 md:text-lg">
-              EMC4U supports industry, aerospace, and research teams with preventive EMC
-              analysis, decision-oriented software methods, and targeted engineering support
-              from architecture definition to qualification.
+              EMC4U supports industrial, aerospace, and research programs with preventive EMC
+              analysis, structured software methods, and engineering support from architecture
+              definition through qualification.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -43,7 +43,7 @@ export default async function Home() {
             <ul className="mt-4 space-y-3 text-sm leading-relaxed text-slate-200">
               <li>PhD-level EMC expertise with 15+ years in aerospace engineering environments.</li>
               <li>Preventive approach focused on risk reduction before integration bottlenecks.</li>
-              <li>Project-specific software methods for faster and more reliable technical decisions.</li>
+              <li>Program-specific software methods for faster and more reliable technical decisions.</li>
             </ul>
           </div>
         </div>
@@ -108,7 +108,7 @@ export default async function Home() {
           industrial and research programs.
           <div className="mt-4">
             <Link href="/about" className="font-medium text-slate-900 underline">
-              Learn more about the founder and background
+              Learn more about the background and experience
             </Link>
           </div>
         </div>

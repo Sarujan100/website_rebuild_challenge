@@ -7,8 +7,7 @@ export function Footer() {
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">EMC4U</p>
           <p className="mt-3 leading-relaxed">
-            Electromagnetic compatibility consulting and software methods for industry,
-            aerospace, and research teams.
+            EMC consulting and software methods for industrial, aerospace, and research programs.
           </p>
         </div>
         <div>
@@ -16,17 +15,17 @@ export function Footer() {
           <ul className="mt-3 space-y-2">
             <li>
               <Link href="/expertise" className="hover:text-slate-950">
-                EMC Consulting
+                Consulting
               </Link>
             </li>
             <li>
               <Link href="/software" className="hover:text-slate-950">
-                Software Methods
+                Software
               </Link>
             </li>
             <li>
               <Link href="/resources" className="hover:text-slate-950">
-                Publications & Resources
+                Resources
               </Link>
             </li>
           </ul>

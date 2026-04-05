@@ -6,7 +6,7 @@ export default function ContactPage() {
     <div>
       <Section
         eyebrow="Contact"
-        title="Discuss your project"
+        title="Start a technical discussion"
         description="Share your technical context and constraints. You will receive a response aligned with your project scope."
       >
         <div className="grid gap-6 md:grid-cols-[1fr_1.4fr]">
