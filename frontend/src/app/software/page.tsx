@@ -5,8 +5,8 @@ export default function SoftwarePage() {
     <div>
       <Section
         eyebrow="Software"
-        title="Engineering software tailored to EMC decisions"
-        description="EMC4U develops focused software methods to support early EMC decisions with faster setup and stronger traceability than generic workflows."
+        title="Engineering software for EMC decision support"
+        description="EMC4U develops focused software methods for early EMC decisions, test preparation, and traceable technical reviews."
       />
 
       <Section title="Software families">

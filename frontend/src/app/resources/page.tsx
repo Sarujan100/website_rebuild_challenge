@@ -12,8 +12,8 @@ export default async function ResourcesPage() {
     <div>
       <Section
         eyebrow="Resources"
-        title="Articles and scientific publications"
-        description="Technical content covering EMC methods, engineering decision frameworks, and scientific communications."
+        title="Articles and technical publications"
+        description="Technical content covering EMC methods, testing strategy, and engineering decision frameworks."
       >
         <ResourcesOverview articles={articles} publications={publications} />
       </Section>

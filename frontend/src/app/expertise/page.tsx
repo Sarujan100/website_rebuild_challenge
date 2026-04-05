@@ -5,8 +5,8 @@ export default function ExpertisePage() {
     <div>
       <Section
         eyebrow="Expertise"
-        title="EMC consulting for complex electronic systems"
-        description="EMC4U supports engineering teams from early architecture reviews to anomaly resolution with traceable methods aligned to program constraints."
+        title="EMC engineering for complex industrial systems"
+        description="EMC4U supports teams from early architecture review to testing and anomaly resolution with methods aligned to program constraints."
       />
 
       <Section title="Service lines">
@@ -16,13 +16,13 @@ export default function ExpertisePage() {
               title: "System EMC Architecture",
               problem: "EMC risks identified too late during integration and test phases.",
               solution:
-                "Early mapping of perturbators, susceptible functions, coupling paths, and control points.",
+                "Early mapping of perturbation sources, susceptible functions, coupling paths, and control points.",
             },
             {
-              title: "Signal & Power Integrity",
-              problem: "Insufficient margins on sensitive electronic chains.",
+              title: "EMC Testing & Validation",
+              problem: "Late test failures increase schedule pressure and redesign effort.",
               solution:
-                "Multi-scale analysis from system level down to equipment and board-level constraints.",
+                "Pre-compliance strategy, test planning, and targeted checks before qualification campaigns.",
             },
             {
               title: "Anomaly Resolution",

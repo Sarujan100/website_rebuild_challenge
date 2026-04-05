@@ -16,12 +16,12 @@ export default async function Home() {
               Electromagnetic Compatibility Consulting
             </p>
             <h1 className="mt-4 text-4xl font-semibold tracking-tight md:text-5xl">
-              EMC expertise and software support for mission-critical engineering programs.
+              EMC testing, consulting, and software support for mission-critical programs.
             </h1>
             <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-200 md:text-lg">
-              EMC4U supports industrial, aerospace, and research programs with preventive EMC
-              analysis, structured software methods, and engineering support from architecture
-              definition through qualification.
+              EMC4U supports industrial, aerospace, and research teams with preventive EMC
+              analysis, test preparation, and engineering support from architecture definition
+              through qualification.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -61,12 +61,12 @@ export default async function Home() {
               text: "System-level and equipment-level EMC analysis for architecture choices, integration readiness, and anomaly resolution.",
             },
             {
-              title: "Custom Software",
-              text: "Project-specific numerical methods to evaluate EMC risks, sensitivities, and design margins early.",
+              title: "EMC Testing Support",
+              text: "Test planning, pre-compliance checks, and measurement strategy to reduce risk before formal qualification campaigns.",
             },
             {
-              title: "Technical Support & Training",
-              text: "Practical support and focused training to align project teams on EMC requirements and execution methods.",
+              title: "Industrial Software Methods",
+              text: "Project-specific numerical methods to evaluate EMC risks, sensitivities, and design margins with traceable outputs.",
             },
           ].map((item) => (
             <article key={item.title} className="rounded-lg border border-slate-200 bg-white p-5">
@@ -116,7 +116,7 @@ export default async function Home() {
 
       <Section
         eyebrow="Resources"
-        title="Latest articles and technical references"
+        title="Technical notes and publications"
         description="Selected content on EMC methodology, system integration constraints, and engineering decision practices."
       >
         <div className="grid gap-4 md:grid-cols-3">
@@ -136,14 +136,14 @@ export default async function Home() {
       </Section>
 
       <Section
-        title="Need support on a current EMC challenge?"
-        description="Share your project context and constraints to define an intervention scope adapted to your objectives."
+        title="Need support for an EMC program?"
+        description="Share your project context and constraints to define a focused intervention scope."
       >
         <Link
           href="/contact"
           className="inline-flex rounded-md bg-slate-900 px-5 py-3 text-sm font-semibold text-white"
         >
-          Contact EMC4U
+          Contact the EMC4U team
         </Link>
       </Section>
     </div>
