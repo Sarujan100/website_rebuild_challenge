@@ -54,6 +54,9 @@ export default async function Home() {
         title="Technical support where EMC decisions matter"
         description="Focused interventions for engineering organizations that require traceable methods, measurable margins, and credible technical deliverables."
       >
+        <p className="mb-6 text-sm leading-relaxed text-slate-700">
+          We work with teams that need more than off-the-shelf advice. Our approach is tailored to your systems, schedules, and constraints—grounded in hands-on experience across aerospace, industrial, and research environments.
+        </p>
         <div className="grid gap-4 md:grid-cols-3">
           {[
             {
@@ -119,6 +122,9 @@ export default async function Home() {
         title="Technical notes and publications"
         description="Selected content on EMC methodology, system integration constraints, and engineering decision practices."
       >
+        <p className="mb-6 text-sm leading-relaxed text-slate-700">
+          We share what we've learned. Practical guidance on EMC architecture, testing strategy, and how to keep margins under control.
+        </p>
         <div className="grid gap-4 md:grid-cols-3">
           {latestArticles.map((article) => (
             <article key={article.slug} className="rounded-lg border border-slate-200 bg-white p-5">

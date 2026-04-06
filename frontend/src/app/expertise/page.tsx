@@ -7,7 +7,11 @@ export default function ExpertisePage() {
         eyebrow="Expertise"
         title="EMC engineering for complex industrial systems"
         description="EMC4U supports teams from early architecture review to testing and anomaly resolution with methods aligned to program constraints."
-      />
+      >
+        <p className="mb-6 text-sm leading-relaxed text-slate-700">
+          Our approach is preventive, not reactive. We help identify EMC risks before they become integration bottlenecks, using structured methods and traceable analysis.
+        </p>
+      </Section>
 
       <Section title="Service lines">
         <div className="grid gap-5 md:grid-cols-3">

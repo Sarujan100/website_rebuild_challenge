@@ -7,7 +7,11 @@ export default function SoftwarePage() {
         eyebrow="Software"
         title="Engineering software for EMC decision support"
         description="EMC4U develops focused software methods for early EMC decisions, test preparation, and traceable technical reviews."
-      />
+      >
+        <p className="mb-6 text-sm leading-relaxed text-slate-700">
+          Our tools are built for engineers, not marketers. Each addresses a specific decision point in your EMC workflow with transparent assumptions and audit-ready output.
+        </p>
+      </Section>
 
       <Section title="Software families">
         <div className="grid gap-4 md:grid-cols-3">
