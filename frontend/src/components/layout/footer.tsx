@@ -7,7 +7,7 @@ export function Footer() {
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">EMC4U</p>
           <p className="mt-3 leading-relaxed">
-            EMC consulting and software methods for industrial, aerospace, and research programs.
+            EMC testing, consulting, and software methods for industrial, aerospace, and research programs.
           </p>
         </div>
         <div>

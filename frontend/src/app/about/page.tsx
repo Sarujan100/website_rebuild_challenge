@@ -6,13 +6,13 @@ export default function AboutPage() {
       <Section
         eyebrow="About"
         title="Founder-led expertise"
-        description="EMC4U is led by Laurent Patier, PhD in electromagnetic compatibility, with 15+ years in aerospace engineering environments and a sustained publication record in EMC methods."
+        description="EMC4U is led by Laurent Patier, PhD in electromagnetic compatibility, with over 15 years in aerospace engineering and a sustained publication record in EMC methods."
       >
         <div className="rounded-lg border border-slate-200 bg-white p-6 text-sm leading-relaxed text-slate-700">
-          The company was created to deliver practical EMC expertise and software-driven
-          engineering support for industrial and research organizations. Work focuses on
-          preventive analysis, robust integration strategies, and measurable performance
-          margins across project phases.
+          EMC4U was created to deliver practical EMC expertise, testing support, and
+          software-driven engineering methods for industrial and research organizations.
+          Work focuses on preventive analysis, robust integration strategies, and
+          measurable performance margins across project phases.
         </div>
       </Section>
 

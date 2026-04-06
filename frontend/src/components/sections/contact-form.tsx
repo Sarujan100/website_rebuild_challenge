@@ -53,7 +53,7 @@ export function ContactForm() {
       </div>
 
       <label className="grid gap-1 text-sm text-slate-700">
-        Request Type
+        Inquiry Type
         <select name="inquiryType" defaultValue="general" className="rounded-md border border-slate-300 px-3 py-2">
           <option value="general">General</option>
           <option value="consulting">Consulting</option>

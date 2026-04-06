@@ -8,7 +8,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "EMC4U | EMC Expertise & Engineering Software",
   description:
-    "Electromagnetic compatibility consulting, software methods, and technical support for industry, aerospace, and research projects.",
+    "Electromagnetic compatibility testing, consulting, and industrial system support for aerospace, industry, and research programs.",
 };
 
 export default function RootLayout({
